@@ -1,0 +1,18 @@
+__pycache__/
+
+# name of virtual machine
+kali/
+.env 
+
+learn.txt
+note.txt
+
+#dataset
+faiss_index/
+data/
+
+# for here jupyter notebook store for creating the model
+ml/
+
+# it just a test 
+system_check.py
