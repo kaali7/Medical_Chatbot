@@ -2,14 +2,12 @@
 
 import { useEffect, useMemo, useRef, useState } from "react"
 import { ChatBubble, type ChatMessage } from "@/components/maya/chat-bubble"
-import { ChatInput } from "@/components/maya/chat-input"
 import { TypingIndicator } from "@/components/maya/typing-indicator"
 import { useToast } from "@/hooks/use-toast"
 import { v4 as uuid } from "uuid"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { Progress } from "@/components/ui/progress"
-import { Badge } from "@/components/ui/badge"
-import { Shield, Heart, Zap, Sparkles, Trash, Brain, Send } from "lucide-react"
+import { Heart, Zap, Sparkles, Trash, Brain, Send } from "lucide-react"
 
 // Define the expected response type from backend
 interface BackendResponse {
