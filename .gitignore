@@ -11,8 +11,20 @@ note.txt
 faiss_index/
 data/
 
+
 # for here jupyter notebook store for creating the model
 ml/
 
 # it just a test 
 system_check.py
+
+# next.js
+/.next/
+/out/
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# frontend
+node_modules

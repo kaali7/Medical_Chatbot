@@ -4,10 +4,20 @@ from fastapi import FastAPI, HTTPException
 # routes model
 from routes_model import MODEL_VERSION
 from routes import chat_router
+from fastapi.middleware.cors import CORSMiddleware
 
      
 # Initialize FastAPI app and chatbot
 app = FastAPI(title="Medical Chatbot API", version=MODEL_VERSION)
+
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],  # Next.js default port
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 @app.get("/", tags=['Home'])
 def home_chat():
