@@ -28,3 +28,7 @@ next-env.d.ts
 
 # frontend
 node_modules
+
+# just creating diagram or flow chart of working 
+diatest.dio
+

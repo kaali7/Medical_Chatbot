@@ -2,10 +2,10 @@
 from fastapi import FastAPI, HTTPException
 
 # routes model
-from routes_model import MODEL_VERSION
 from routes import chat_router
 from fastapi.middleware.cors import CORSMiddleware
 
+MODEL_VERSION = '1.0.0'
      
 # Initialize FastAPI app and chatbot
 app = FastAPI(title="Medical Chatbot API", version=MODEL_VERSION)

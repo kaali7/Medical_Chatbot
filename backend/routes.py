@@ -27,7 +27,7 @@ def medical_chatbot(question:User_Input_Model):
     print(f"predict: {data_store}")
 
     # update history 
-    maya_chatbot.update_history(data_store)
+    maya_chatbot.save_chat_history(data_store)
 
     return repsonse
 
